@@ -1,3 +1,8 @@
+## 0.21.7
+
+### Fixes
+- **Security update**: Bumped dependencies to address security vulnerabilities
+
 ## 0.21.6
 
 ### Enhancements
