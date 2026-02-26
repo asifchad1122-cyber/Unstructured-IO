@@ -1,3 +1,8 @@
+## 0.21.8
+
+### Enhancements
+- Add a heuristic to check for complex pdfs and bypass pdf_miner
+
 ## 0.21.7
 
 ### Enhancements
